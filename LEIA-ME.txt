@@ -1,0 +1,2 @@
+UFSM Tracker 2.0
+Extraia o ZIP. Crie um repositório público no GitHub, envie os cinco arquivos do aplicativo para a raiz, faça commit. Em Settings > Pages, escolha Deploy from a branch, main, / (root), Save. Abra o endereço publicado no Safari do iPhone. Compartilhar > Adicionar à Tela de Início. Abra pelo ícone, espere a mensagem de modo offline preparado e teste em modo avião. Exporte backups JSON regularmente: o iOS pode remover dados locais. Importe backups antigos em Backup e ajustes. Não envie backups pessoais ao repositório.
